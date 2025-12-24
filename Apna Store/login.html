@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Login/Register</title>
+    <link rel="stylesheet" href="style.css" />
+    <style></style>
+  </head>
+  <body>
+    <div class="scene">
+      <div id="flipCard" class="card-container">
+        <!-- Login Form -->
+        <div class="card front">
+          <h2 class="title">Login</h2>
+          <div class="field">
+            <span class="input-icon">📧</span>
+            <input
+              type="email"
+              id="loginEmail"
+              class="input-field"
+              placeholder="Email"
+              required
+            />
+          </div>
+          <div class="field">
+            <span class="input-icon">🔒</span>
+            <input
+              type="password"
+              id="loginPassword"
+              class="input-field"
+              placeholder="Password"
+              required
+            />
+          </div>
+          <button class="btn" onclick="login()">Login</button>
+          <span class="btn-link" onclick="flip()"
+            >Don't have an account? Register</span
+          >
+        </div>
+
+        <!-- Register Form -->
+        <div class="card back">
+          <h2 class="title">Register</h2>
+          <form id="registerForm">
+            <div class="field">
+              <span class="input-icon">👤</span>
+              <input
+                type="text"
+                id="regName"
+                class="input-field"
+                placeholder="Full Name"
+                required
+              />
+            </div>
+            <div class="field">
+              <span class="input-icon">📧</span>
+              <input
+                type="email"
+                id="regEmail"
+                class="input-field"
+                placeholder="Email"
+                required
+              />
+            </div>
+            <div class="field">
+              <span class="input-icon">🔒</span>
+              <input
+                type="password"
+                id="regPassword"
+                class="input-field"
+                placeholder="Password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn">Register</button>
+          </form>
+          <span class="btn-link" onclick="flip()"
+            >Already have an account? Login</span
+          >
+        </div>
+      </div>
+    </div>
+
+   
+
+  </body>
+</html>

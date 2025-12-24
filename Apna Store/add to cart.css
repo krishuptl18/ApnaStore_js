@@ -1,0 +1,48 @@
+ body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .cart-item {
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      padding: 15px;
+      background-color: #fff;
+    }
+    .cart-item img {
+      max-width: 150px;
+      border-radius: 8px;
+    }
+    .cart-summary {
+      border-top: 2px solid #ccc;
+      padding-top: 15px;
+    }
+   .navbar {
+      background-color: black; /* Royal Purple */
+      border-bottom: 2px solid #e6e6fa; /* Lavender */
+     }
+
+     .navbar-brand,
+     .navbar .form-control,
+     .navbar .btn {
+     color: #e6e6fa;
+     border-color: #e6e6fa;
+    }
+
+   .navbar .btn.btn-outline-light {
+       color: #e6e6fa;
+       border-color: #e6e6fa;
+    }
+
+    .navbar .btn-light.btn-logout {
+         background-color: #e6e6fa;
+         color: #4b0082;
+         border: none;
+    }
+ .cart-item {
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 10px;
+      margin-bottom: 20px;
+      background-color: #f9f9f9;
+    }
